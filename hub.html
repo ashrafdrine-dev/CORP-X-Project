@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr" class="has-navbar-fixed-top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Hub | CORP-X</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"></script>
+</head>
+<body>
+
+    <nav class="navbar is-fixed-top is-link shadow">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                    <i class="fas fa-rocket fa-lg mr-2"></i> <strong>CORP-X</strong>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <div class="navbar-start">
+                    <a class="navbar-item" href="index.html"><i class="fas fa-arrow-left mr-2"></i> Accueil</a>
+                    <a class="navbar-item" href="dashboard.html"><i class="fas fa-home mr-2"></i> Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="columns">
+            
+            <aside class="column is-3 mt-4">
+                <div class="menu box shadow-sm">
+                    <p class="menu-label">Navigation</p>
+                    <ul class="menu-list">
+                        <li><a href="index.html" class="has-text-link"><i class="fas fa-chevron-left mr-2"></i> Retour à l'accueil</a></li>
+                    </ul>
+
+                    <p class="menu-label">Général</p>
+                    <ul class="menu-list">
+                        <li><a class="is-active"><i class="fas fa-th-large mr-2"></i> Tous les services (20)</a></li>
+                        <li><a href="consulting.html"><i class="fas fa-user-tie mr-2"></i> Consulting</a></li>
+                        <li><a href="projets.html"><i class="fas fa-tasks mr-2"></i> Nos Projets</a></li>
+                    </ul>
+
+                    <p class="menu-label">Administration</p>
+                    <ul class="menu-list">
+                        <li><a href="settings.html"><i class="fas fa-cog mr-2"></i> Paramètres</a></li>
+                        <li><a href="factures.html"><i class="fas fa-file-invoice-dollar mr-2"></i> Facturation</a></li>
+                    </ul>
+
+                    <p class="menu-label">Expertise</p>
+                    <ul class="menu-list">
+                        <li><a href="b2b.html"><i class="fas fa-building mr-2"></i> Solutions B2B</a></li>
+                        <li><a href="b2c.html"><i class="fas fa-shopping-bag mr-2"></i> Expérience B2C</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="column is-9 animate-in">
+                
+                <div class="field mb-5">
+                    <p class="control has-icons-left">
+                        <input class="input is-rounded is-link shadow-sm" type="text" id="searchInput" placeholder="Rechercher parmi nos 20 services (ex: Blockchain, Data, Web...)" onkeyup="filterServices()">
+                        <span class="icon is-small is-left">
+                            <i class="fas fa-search"></i>
+                        </span>
+                    </p>
+                </div>
+
+                <div class="columns is-multiline" id="servicesGrid">
+                    
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Architecture Logicielle</p>
+                                <p class="subtitle is-6">Code robuste (B2B)</p>
+                                <div class="content">Solutions critiques pour infrastructures complexes.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">E-Commerce Mobile</p>
+                                <p class="subtitle is-6">Expérience Client (B2C)</p>
+                                <div class="content">Apps iOS/Android haute performance pour la vente.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Cyber-Sécurité & Audit</p>
+                                <p class="subtitle is-6">Protection (B2B)</p>
+                                <div class="content">Tests d'intrusion et sécurisation des données.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Intelligence Artificielle</p>
+                                <p class="subtitle is-6">IA & Automation (B2B)</p>
+                                <div class="content">Apprentissage automatique et optimisation IA.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Design Interface UI/UX</p>
+                                <p class="subtitle is-6">Expérience (B2C)</p>
+                                <div class="content">Design moderne centré sur l'utilisateur.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Marketing Web & SEO</p>
+                                <p class="subtitle is-6">Visibilité (B2C)</p>
+                                <div class="content">Optimisation moteurs de recherche et publicités.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Infrastructures Cloud</p>
+                                <p class="subtitle is-6">Cloud (B2B)</p>
+                                <div class="content">Gestion AWS, Azure et Google Cloud.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Maintenance & Support</p>
+                                <p class="subtitle is-6">Assistance (B2C)</p>
+                                <div class="content">Support technique 24/7 et mises à jour.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Blockchain & Web3</p>
+                                <p class="subtitle is-6">Décentralisation (B2B)</p>
+                                <div class="content">Smart contracts et solutions de finance décentralisée.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Big Data & Analytics</p>
+                                <p class="subtitle is-6">Analyse de Données (B2B)</p>
+                                <div class="content">Traitement de volumes massifs pour aide à la décision.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Développement Web Fullstack</p>
+                                <p class="subtitle is-6">Sites & Web Apps (B2C)</p>
+                                <div class="content">Création de plateformes sur mesure avec React/Node.js.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Internet des Objets (IoT)</p>
+                                <p class="subtitle is-6">Objets Connectés (B2B)</p>
+                                <div class="content">Capteurs et systèmes embarqués pour l'industrie.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Réalité Augmentée / VR</p>
+                                <p class="subtitle is-6">Immersion (B2C)</p>
+                                <div class="content">Expériences immersives pour le retail et la formation.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Conseil en Transformation</p>
+                                <p class="subtitle is-6">Stratégie Digitale (B2B)</p>
+                                <div class="content">Accompagnement au changement pour entreprises.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Gestion de Serveurs Dédiés</p>
+                                <p class="subtitle is-6">Infogérance (B2B)</p>
+                                <div class="content">Hébergement haute disponibilité et monitoring.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Production Vidéo & Motion</p>
+                                <p class="subtitle is-6">Contenu Créatif (B2C)</p>
+                                <div class="content">Montage vidéo et animations graphiques professionnelles.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">API & Microservices</p>
+                                <p class="subtitle is-6">Intégration (B2B)</p>
+                                <div class="content">Développement d'APIs sécurisées pour vos partenaires.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">CRM & ERP Solutions</p>
+                                <p class="subtitle is-6">Outils de Gestion (B2B)</p>
+                                <div class="content">Installation et personnalisation de Salesforce/Odoo.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2b.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">E-Learning & LMS</p>
+                                <p class="subtitle is-6">Formation en ligne (B2C)</p>
+                                <div class="content">Plateformes de cours et gestion de certifications.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                    <div class="column is-6 service-item">
+                        <div class="card service-card">
+                            <div class="card-content">
+                                <p class="title is-5 service-title">Audit d'Accessibilité</p>
+                                <p class="subtitle is-6">Conformité RGAA (B2C)</p>
+                                <div class="content">Rendre vos services web accessibles à tous.</div>
+                            </div>
+                            <footer class="card-footer"><a href="b2c.html" class="card-footer-item">Voir plus</a></footer>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        function filterServices() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let items = document.getElementsByClassName('service-item');
+            for (let i = 0; i < items.length; i++) {
+                let title = items[i].querySelector('.service-title').innerText.toLowerCase();
+                let subtitle = items[i].querySelector('.subtitle').innerText.toLowerCase();
+                if (title.includes(input) || subtitle.includes(input)) {
+                    items[i].style.display = "";
+                } else {
+                    items[i].style.display = "none";
+                }
+            }
+        }
+    </script>
+</body>
+</html>

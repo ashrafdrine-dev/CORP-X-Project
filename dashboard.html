@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr" class="has-navbar-fixed-top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | CORP-X</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"></script>
+</head>
+<body>
+
+    <nav class="navbar is-fixed-top is-link shadow">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="hub.html">
+                    <i class="fas fa-rocket fa-lg mr-2"></i> <strong>CORP-X</strong>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="columns">
+            
+            <aside class="column is-3 mt-4">
+                <div class="menu box shadow-sm">
+                    <p class="menu-label">Principal</p>
+                    <ul class="menu-list">
+                        <li><a href="dashboard.html" class="is-active"><i class="fas fa-home mr-2"></i> Dashboard</a></li>
+                        <li><a href="hub.html"><i class="fas fa-th-large mr-2"></i> Tous les services</a></li>
+                    </ul>
+                    <p class="menu-label">Gestion</p>
+                    <ul class="menu-list">
+                        <li><a href="projets.html"><i class="fas fa-tasks mr-2"></i> Projets en cours</a></li>
+                        <li><a href="factures.html"><i class="fas fa-file-invoice-dollar mr-2"></i> Revenus</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="column is-9 animate-in">
+                <h1 class="title">Tableau de Bord</h1>
+
+                <div class="columns is-multiline">
+                    <div class="column is-4">
+                        <div class="box has-background-link has-text-white shadow-sm">
+                            <p class="heading">Chiffre d'Affaires</p>
+                            <p class="title has-text-white">12,450 €</p>
+                            <p class="is-size-7"><i class="fas fa-arrow-up"></i> +12% ce mois</p>
+                        </div>
+                    </div>
+                    <div class="column is-4">
+                        <div class="box has-background-primary has-text-white shadow-sm">
+                            <p class="heading">Projets Actifs</p>
+                            <p class="title has-text-white">8</p>
+                            <p class="is-size-7">2 en attente de validation</p>
+                        </div>
+                    </div>
+                    <div class="column is-4">
+                        <div class="box has-background-info has-text-white shadow-sm">
+                            <p class="heading">Nouveaux Clients</p>
+                            <p class="title has-text-white">24</p>
+                            <p class="is-size-7"><i class="fas fa-user-plus"></i> +5 cette semaine</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="columns">
+                    <div class="column is-8">
+                        <div class="box shadow-sm">
+                            <h3 class="title is-5">Évolution des performances</h3>
+                            <div style="height: 200px; display: flex; align-items: flex-end; gap: 10px; border-bottom: 2px solid #eee; padding-bottom: 10px;">
+                                <div style="flex:1; background: #4a6ee0; height: 40%; border-radius: 4px 4px 0 0;" title="Janvier"></div>
+                                <div style="flex:1; background: #4a6ee0; height: 60%; border-radius: 4px 4px 0 0;" title="Février"></div>
+                                <div style="flex:1; background: #4a6ee0; height: 55%; border-radius: 4px 4px 0 0;" title="Mars"></div>
+                                <div style="flex:1; background: #4a6ee0; height: 85%; border-radius: 4px 4px 0 0;" title="Avril"></div>
+                                <div style="flex:1; background: #00d1b2; height: 100%; border-radius: 4px 4px 0 0;" title="Mai (Actuel)"></div>
+                            </div>
+                            <p class="has-text-centered is-size-7 mt-2">Mois de l'année (Performance relative)</p>
+                        </div>
+                    </div>
+
+                    <div class="column is-4">
+                        <div class="box shadow-sm">
+                            <h3 class="title is-5">Activités récentes</h3>
+                            <ul class="is-size-7">
+                                <li class="mb-2"><strong>Facture #002</strong> payée par Client A.</li>
+                                <li class="mb-2"><strong>Nouveau projet</strong> "Mobile App" créé.</li>
+                                <li class="mb-2"><strong>Paramètres</strong> mis à jour par l'admin.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr" class="has-navbar-fixed-top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Développement Logiciel | CORP-X</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"></script>
+    
+    <style>
+        :root {
+            --sidebar-width: 260px;
+            --transition-speed: 0.3s;
+            --primary-color: #485fc7;
+            --success-bg: #effaf5;
+            --info-bg: #f0f5ff;
+        }
+
+        body {
+            background-color: #f4f7f9;
+            min-height: 100vh;
+        }
+
+        .animate-in {
+            animation: fadeInPage 0.5s ease-out;
+        }
+
+        @keyframes fadeInPage {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .box.has-background-info-dark {
+            padding: 3rem 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .tag.is-info.is-light {
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+        
+        .tag.is-info.is-light:hover {
+            background-color: var(--primary-color) !important;
+            color: white !important;
+            transform: scale(1.1);
+        }
+
+        .notification.is-link.is-light {
+            border-radius: 12px;
+            border: 1px solid rgba(72, 95, 199, 0.2);
+            position: sticky;
+            top: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar is-fixed-top is-link shadow">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                    <i class="fas fa-rocket mr-2"></i> <strong>CORP-X</strong>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-6">
+        <div class="columns">
+            
+            <aside class="column is-3 mt-4">
+                <div class="menu box shadow-sm">
+                    <p class="menu-label">Navigation</p>
+                    <ul class="menu-list">
+                        <li><a href="index.html"><i class="fas fa-arrow-left mr-2"></i> Retour au Hub</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="column is-9 animate-in">
+                <div class="box has-background-info-dark has-text-white">
+                    <h1 class="title has-text-white"><i class="fas fa-code mr-3"></i>Développement Logiciel</h1>
+                    <p class="subtitle has-text-grey-lighter">Des applications robustes, scalables et modernes.</p>
+                </div>
+
+                <div class="columns">
+                    <div class="column is-8">
+                        <h3 class="title is-4">Notre expertise technique</h3>
+                        <p class="content">Nous concevons des solutions sur mesure adaptées à vos besoins métiers. Notre processus suit la méthodologie Agile pour garantir une livraison rapide et de haute qualité.</p>
+                        
+                        <div class="content mt-5">
+                            <h4 class="title is-5">Technologies maîtrisées :</h4>
+                            <div class="tags are-medium">
+                                <span class="tag is-info is-light">React.js</span>
+                                <span class="tag is-info is-light">Node.js</span>
+                                <span class="tag is-info is-light">Python</span>
+                                <span class="tag is-info is-light">PostgreSQL</span>
+                                <span class="tag is-info is-light">Docker</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-4">
+                        <div class="notification is-link is-light">
+                            <h4 class="title is-5">Prêt à coder ?</h4>
+                            <p>Estimation gratuite sous 48h.</p>
+                            <button class="button is-link is-fullwidth mt-3">Lancer un projet</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>

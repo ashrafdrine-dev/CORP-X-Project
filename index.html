@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashraf Drine | Portfolio Professionnel</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"></script>
+    <style>
+        .hero.is-fullheight {
+            background: radial-gradient(circle at center, #1b2735 0%, #090a0f 100%);
+        }
+
+        .glass-box {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            padding: 4rem 2rem;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: rgba(0, 209, 178, 0.1);
+            color: #00d1b2;
+            border: 1px solid #00d1b2;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .portfolio-name {
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    font-weight: 900;
+    background: linear-gradient(to bottom, #ffffff 0%, #aaaaaa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent; 
+}
+
+        .button.is-custom {
+            background: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+            transition: all 0.4s;
+            font-weight: 600;
+            padding: 1.5rem 3rem;
+        }
+
+        .button.is-custom:hover {
+            background: #fff;
+            color: #000;
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255,255,255,0.4);
+        }
+
+        .footer-socials a {
+            color: rgba(255,255,255,0.5);
+            margin: 0 15px;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .footer-socials a:hover {
+            color: #fff;
+            transform: translateY(-3px);
+        }
+
+        .footer-socials a:hover::after {
+            content: attr(data-label);
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.7rem;
+            background: #333;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <section class="hero is-fullheight">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                
+                <div class="glass-box column is-6 is-offset-3">
+                    <div class="status-badge">
+                        <i class="fas fa-circle mr-2" style="font-size: 8px;"></i> DISPONIBLE POUR PROJETS
+                    </div>
+
+                    <h1 class="title is-1 portfolio-name mb-4">
+                        ASHRAF DRINE
+                    </h1>
+                    
+                    <h2 class="subtitle is-5 has-text-grey-lighter mb-6">
+                        EXPERT DIGITAL • CORP-X SOLUTIONS
+                    </h2>
+
+                    <div class="buttons is-centered">
+                        <a href="hub.html" class="button is-custom is-rounded">
+                            <span class="icon"><i class="fas fa-chevron-right"></i></span>
+                            <span>CONSULTER MON TRAVAIL</span>
+                        </a>
+                    </div>
+
+                    <div class="footer-socials mt-6">
+                        <a href="https://www.linkedin.com/in/votre-profil" target="_blank" data-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        
+                        <a href="mailto:ashrafdrine@gmail.com" data-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        
+                        <a href="#" data-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</body>
+</html>
